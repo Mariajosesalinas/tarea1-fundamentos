@@ -15,3 +15,9 @@ tarea 1 fundamentos 25-08-2026
  ###Analisis del resultado de la variación porcentual de los niños nacidos en chile 
   # El resultado obtenido fue de -38% esto a significado que la tasa de nacimientos 
   #a disminuido en un 38% durante los 20 años evaluados.
+  
+  
+  ###Se realizo un calculo para encontrar el numero minimo y maximo de natalidad
+  # durante los 20 años de estudio, en donde el valor del minimo es de 1,2 y el valor
+  #maximo es de 1,9 por lo tanto se puede ver que no existe una gran diferencia en 
+  #los nacimientos de los niños a medida que van pasando los años 
